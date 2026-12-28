@@ -4,6 +4,10 @@ A security assessment report that shows findings and unfinished checks.
 
 [Open the application](https://coverageproof-demo.onrender.com/) · [Read the November 9 assessment report](samples/current-owned-http/assessment-nov9.pdf)
 
+![CoverageProof guided demo after both checks ran: two answered conditions, no unanswered checks and one finding candidate](docs/screenshots/guided-demo.png)
+
+*The guided demo, run locally against the project's own test fixture.*
+
 ## The problem
 
 An analyst may have several scanner reports and still not know what was actually checked. A missing result could mean a check found nothing, failed or never ran. Combining findings alone leaves that question unanswered.
